@@ -1,6 +1,6 @@
 # The Founding Fathers of the United States
 
-The Founding Fathers were a group of American leaders who united the Thirteen Colonies, led the War of Independence from Great Britain, and built a new country. Seven key figures are often referred to as the Founding Fathers:
+The Founding Fathers were a group of American leaders who united the Thirteen Colonies, led the War of Independence from Great Britain, and built a new country. Their collective efforts laid the groundwork for the United States as a republic. Seven key figures are often referred to as the Founding Fathers:
 
 *   **George Washington:** Commander of the Continental Army during the Revolutionary War and the first President of the United States.
 *   **John Adams:** A leading advocate for independence, a diplomat, and the second President of the United States.
